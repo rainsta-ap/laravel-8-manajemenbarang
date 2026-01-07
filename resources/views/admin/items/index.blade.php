@@ -31,7 +31,6 @@
                     <table class="table table-bordered table-striped">
                         <thead>
                             <tr>
-                                <th>ID</th>
                                 <th>Name</th>
                                 <th>Description</th>
                                 <th>Price</th>
@@ -43,7 +42,6 @@
                         <tbody>
                             @forelse($items as $item)
                                 <tr>
-                                    <td>{{ $item->id }}</td>
                                     <td>{{ $item->name }}</td>
                                     <td>{{ Str::limit($item->description, 50) }}</td>
                                     <td>${{ number_format($item->price, 2) }}</td>
